@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/n0zer0d4y-chronos-protocol-badge.png)](https://mseep.ai/app/n0zer0d4y-chronos-protocol)
+
 ﻿# Chronos Protocol
 
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
